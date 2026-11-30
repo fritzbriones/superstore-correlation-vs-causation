@@ -1,5 +1,7 @@
 # Correlation vs. Causation: Does Discounting *Cause* Profit Loss?
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 A statistics-focused companion to my [Superstore sales analysis](https://github.com/fritzbriones/superstore-sales-analysis).
 That project found that heavily discounted lines earn thinner margins. This one asks what a
 careful analyst can actually conclude from that, and what the business should do about it.
